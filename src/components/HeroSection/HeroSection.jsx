@@ -54,8 +54,8 @@ export default function HeroSection() {
             Product-minded Full Stack Engineer & founder.
           </h1>
           <p className="max-w-xl text-base leading-7 text-white/65 md:text-lg">
-            I build scalable SaaS, mobile platforms, and AI-integrated systems — from concept to
-            market — with calm craft and production discipline.
+            I build scalable SaaS, mobile platforms, and AI-integrated systems, from concept to
+            market, with calm craft and production discipline.
           </p>
 
           <div className="mt-2 flex flex-col gap-3 sm:flex-row">
@@ -64,9 +64,9 @@ export default function HeroSection() {
                 Start a project
               </Btn>
             </Link>
-            <Link href="/projects" className="w-full sm:w-fit">
+            <Link href="https://www.upwork.com/freelancers/~013f63d0a182eba404" className="w-full sm:w-fit">
               <span className="actionBtn-outline w-full !border-white/25 !text-white hover:!bg-white hover:!text-ink sm:w-fit">
-                View work
+                Hire Me on Upwork
               </span>
             </Link>
             <Link
