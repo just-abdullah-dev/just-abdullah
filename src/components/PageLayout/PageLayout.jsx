@@ -1,5 +1,6 @@
 import Header from "./Header/Header";
 import Footer from "./Footer/Footer";
+import IntroFloat from "@/components/IntroVideo/IntroFloat";
 
 export default function PageLayout({ children, fullBleed = false }) {
   return (
@@ -9,6 +10,7 @@ export default function PageLayout({ children, fullBleed = false }) {
         {children}
       </main>
       <Footer />
+      <IntroFloat />
     </div>
   );
 }

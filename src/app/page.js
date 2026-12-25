@@ -3,6 +3,7 @@ import Trust from "@/components/CustomerFeedback/Trust";
 import Education from "@/components/Education/Education";
 import ExperienceTimeline from "@/components/Experience/ExperienceTimeline";
 import HeroSection from "@/components/HeroSection/HeroSection";
+import IntroBand from "@/components/IntroVideo/IntroBand";
 import LaunchPad from "@/components/LaunchPad/LaunchPad";
 import PageLayout from "@/components/PageLayout/PageLayout";
 import Projects from "@/components/ProjectsPage/Projects";
@@ -19,8 +20,9 @@ export const metadata = buildMetadata({
 export default function Home() {
   return (
     <PageLayout fullBleed>
-      <HeroSection />
+      <HeroSection scrollHref="#intro-video" />
       <div className="shell flex flex-col">
+        <IntroBand />
         <Projects showMoreBtn limit={3} />
         <Trust />
         <ExperienceTimeline />

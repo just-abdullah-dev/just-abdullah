@@ -7,7 +7,7 @@ import { ArrowDown, Download } from "lucide-react";
 import Btn from "../utils/Btn";
 import { SITE } from "@/lib/site";
 
-export default function HeroSection() {
+export default function HeroSection({ scrollHref = "#projects" }) {
   const reduce = useReducedMotion();
 
   return (
@@ -51,7 +51,7 @@ export default function HeroSection() {
           transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
         >
           <h1 className="text-balance text-2xl font-medium leading-snug text-white/95 md:text-3xl lg:text-4xl">
-            Product-minded Full Stack Engineer & founder.
+            Product-minded Full Stack Engineer & Founder.
           </h1>
           <p className="max-w-xl text-base leading-7 text-white/65 md:text-lg">
             I build scalable SaaS, mobile platforms, and AI-integrated systems, from concept to
@@ -81,7 +81,7 @@ export default function HeroSection() {
         </motion.div>
 
         <Link
-          href="#projects"
+          href={scrollHref}
           className="mt-12 inline-flex w-fit items-center gap-2 text-xs uppercase tracking-[0.28em] text-white/45 transition hover:text-white"
         >
           Scroll <ArrowDown size={14} className="opacity-80" />

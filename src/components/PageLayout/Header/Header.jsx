@@ -116,6 +116,21 @@ export default function Header() {
                   </li>
                 );
               })}
+              {pathname === "/" ? (
+                <li>
+                  <Link
+                    href="#intro-video"
+                    onClick={() => setIsOpen(false)}
+                    className={`block rounded-full px-4 py-2 text-sm font-medium transition ${
+                      overlayHome
+                        ? "text-white/70 hover:bg-white/10 hover:text-white"
+                        : "text-ink-muted hover:bg-white hover:text-ink"
+                    }`}
+                  >
+                    Watch Intro
+                  </Link>
+                </li>
+              ) : null}
               <li className="md:ml-2">
                 <Link
                   href="/contact"
