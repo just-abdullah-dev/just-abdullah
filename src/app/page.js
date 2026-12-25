@@ -23,7 +23,7 @@ export default function Home() {
       <HeroSection scrollHref="#intro-video" />
       <div className="shell flex flex-col">
         <IntroBand />
-        <Projects showMoreBtn limit={3} />
+        <Projects showMoreBtn limit={3} columns={2} />
         <Trust />
         <ExperienceTimeline />
         {/* <LaunchPad /> */}

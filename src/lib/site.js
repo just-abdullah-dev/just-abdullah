@@ -13,7 +13,7 @@ export const SITE = {
   phoneDisplay: "+92 314 0571198",
   location: "Haripur, Pakistan",
   locale: "en_US",
-  twitter: "@just_abdullah_3",
+  twitter: "@Abdullah_engr_",
   linkedin: "https://www.linkedin.com/in/just-abdullah-/",
   github: "https://github.com/just-abdullah-dev",
   ogImage: "/about.jpg",
@@ -27,7 +27,7 @@ export const SITE = {
     "hire full stack developer",
   ],
   cvUrl:
-    "https://drive.google.com/file/d/14QYcn8Hk1_TEQq0WXWLzWJVdIhEEVZGm/view?usp=sharing",
+    "https://drive.google.com/file/d/1A6vg_CZkDWFAgHT-3CkX54WgWNJ9KpdG/view?usp=sharing",
 };
 
 export function absoluteUrl(path = "/") {

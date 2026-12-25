@@ -69,6 +69,7 @@ const projects = [
       "/projects/gatetak-5.jpeg",
       "/projects/gatetak-6.jpeg",
       "/projects/gatetak-7.jpeg",
+      "/projects/gatetak-8.jpeg",
     ],
     keywords: ["React Native", "Next.js", "Supabase", "TypeScript", "Logistics", "Mobile"],
     repo: "",
@@ -78,28 +79,6 @@ const projects = [
     summary:
       "Founded GateTak, a city-wide delivery and logistics platform featuring 3 separate React Native mobile apps (Customers, Riders, Vendors) and a Next.js admin panel.",
     desc: "## GateTak — Delivery & Logistics Startup\n\nGateTak is a city-wide delivery and logistics platform founded for Haripur, Pakistan. Built as a full-stack lead across web and mobile.\n\n### Key Highlights:\n- Engineered 3 separate React Native mobile applications for **Customers**, **Riders**, and **Vendors/Restaurants**.\n- Built a centralized Supabase database for real-time tracking, order state transitions, and user account management.\n- Developed an admin control panel using Next.js for operational oversight, managing vendors, rider payouts, and live order status.",
-  },
-  {
-    title: "AWC Veterinary Ordering Platform",
-    tagline: "B2B veterinary compounding pharmacy e-commerce",
-    slug: "awc-veterinary-platform",
-    featured: true,
-    indexable: true,
-    images: [
-      "/projects/awc-2.png",
-      "/projects/awc-3.png",
-      "/projects/awc-4.png",
-      "/projects/awc-5.png",
-      "/projects/awc-1.png",
-    ],
-    keywords: ["Next.js", "React.js", "PostgreSQL", "Prisma", "RBAC", "B2B Workflows"],
-    repo: "",
-    link: "",
-    startedOn: "Oct 2025",
-    completedOn: "Jun 2026",
-    summary:
-      "A B2B veterinary ordering platform with clinic management, prescriptions, and order workflows for 50+ clinics, reducing manual processing by ~40%.",
-    desc: "## AWC Veterinary Ordering Platform\n\nAnimal Welfare Compounding (AWC) Platform is a B2B e-commerce system for a veterinary compounding pharmacy in Australia. Veterinarians register clinics, order compounded medications including quality-assured products and custom made-to-order formulations, and manage prescriptions for animal patients.\n\n### Key Highlights:\n- Built a clinic-first ordering platform serving 50+ clinics, reducing manual processing time by ~40%.\n- Developed a dynamic pricing engine supporting clinic-specific pricing rules and product-level overrides.\n- Implemented secure JWT authentication with granular role-based access control (RBAC) for admins and clinic staff.",
   },
   {
     title: "Astra Wellness Telehealth",
@@ -146,6 +125,28 @@ const projects = [
     summary:
       "An event discovery and voucher management app serving customers, businesses, and super admins with QR redemption and Stripe payments.",
     desc: "## Bonny — Events & Voucher Platform\n\nBonny is a Next.js web application for event discovery and voucher management built at Inostrik. It serves three distinct user roles: regular users, businesses, and super admins.\n\n### Key Highlights:\n- Supabase backend for real-time data storage and dynamic content management.\n- QR-based voucher redemption system for instant in-person verification.\n- Subscription tier management and Stripe payment integration.",
+  },
+  {
+    title: "AWC Veterinary Ordering Platform",
+    tagline: "B2B veterinary compounding pharmacy e-commerce",
+    slug: "awc-veterinary-platform",
+    featured: true,
+    indexable: true,
+    images: [
+      "/projects/awc-2.png",
+      "/projects/awc-3.png",
+      "/projects/awc-4.png",
+      "/projects/awc-5.png",
+      "/projects/awc-1.png",
+    ],
+    keywords: ["Next.js", "React.js", "PostgreSQL", "Prisma", "RBAC", "B2B Workflows"],
+    repo: "",
+    link: "",
+    startedOn: "Oct 2025",
+    completedOn: "Jun 2026",
+    summary:
+      "A B2B veterinary ordering platform with clinic management, prescriptions, and order workflows for 50+ clinics, reducing manual processing by ~40%.",
+    desc: "## AWC Veterinary Ordering Platform\n\nAnimal Welfare Compounding (AWC) Platform is a B2B e-commerce system for a veterinary compounding pharmacy in Australia. Veterinarians register clinics, order compounded medications including quality-assured products and custom made-to-order formulations, and manage prescriptions for animal patients.\n\n### Key Highlights:\n- Built a clinic-first ordering platform serving 50+ clinics, reducing manual processing time by ~40%.\n- Developed a dynamic pricing engine supporting clinic-specific pricing rules and product-level overrides.\n- Implemented secure JWT authentication with granular role-based access control (RBAC) for admins and clinic staff.",
   },
   {
     title: "Nigotis",
@@ -486,7 +487,7 @@ const achievements = [
 const social_links = [
   { name: "LinkedIn", icon: "linkedin", link: "https://www.linkedin.com/in/just-abdullah-/" },
   { name: "GitHub", icon: "github", link: "https://github.com/just-abdullah-dev" },
-  { name: "Twitter", icon: "twitter", link: "https://twitter.com/just_abdullah_3" },
+  { name: "Twitter", icon: "twitter", link: "https://x.com/Abdullah_engr_" },
   { name: "Instagram", icon: "instagram", link: "https://instagram.com/just_abdullah_._" },
   {
     name: "Facebook",

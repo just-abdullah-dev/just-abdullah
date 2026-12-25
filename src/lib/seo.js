@@ -81,7 +81,7 @@ export function personJsonLd() {
     sameAs: [
       SITE.linkedin,
       SITE.github,
-      "https://twitter.com/just_abdullah_3",
+      "https://x.com/Abdullah_engr_",
       "https://instagram.com/just_abdullah_._",
     ],
     knowsAbout: [
